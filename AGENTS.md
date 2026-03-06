@@ -1,0 +1,9 @@
+# AGENTS.md
+## コーディング規約
+- TypeScript使用。JavaScript不可。
+- 日本語コメントOK。
+## テスト
+- Vitest使用。*.test.ts。
+## 禁止事項
+- node_modules直接編集禁止
+- mainブランチ直接コミット禁止
