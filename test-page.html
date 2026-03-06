@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Base - Playwright Test</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+    h1 { color: #333; }
+    input { padding: 8px; margin: 4px 0; width: 200px; }
+    button { padding: 8px 16px; background: #4CAF50; color: white; border: none; cursor: pointer; margin: 4px; }
+    button:hover { background: #45a049; }
+    #result { margin-top: 20px; padding: 12px; background: #f0f0f0; border-radius: 4px; display: none; }
+    #counter { font-size: 2em; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <h1>Mini Base Playground</h1>
+  <div>
+    <input type="text" id="nameInput" placeholder="名前を入力">
+    <button onclick="greet()">挨拶する</button>
+  </div>
+  <div id="result"></div>
+  <hr>
+  <div>
+    <div id="counter">0</div>
+    <button onclick="increment()">+1</button>
+    <button onclick="decrement()">-1</button>
+    <button onclick="reset()">リセット</button>
+  </div>
+  <script>
+    let count = 0;
+    function greet() {
+      const name = document.getElementById('nameInput').value || 'World';
+      const el = document.getElementById('result');
+      el.style.display = 'block';
+      el.textContent = `こんにちは、${name}さん！GPT-5.4の時代へようこそ 🚀`;
+    }
+    function increment() { count++; document.getElementById('counter').textContent = count; }
+    function decrement() { count--; document.getElementById('counter').textContent = count; }
+    function reset() { count = 0; document.getElementById('counter').textContent = count; }
+  </script>
+</body>
+</html>
